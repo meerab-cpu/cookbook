@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="#F5F7FA">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="25dp">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Add New Recipe"
+                android:textColor="#2C3E50"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <ImageView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:src="@drawable/ic_add_recipe_main" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Recipe Title *"
+            android:textColor="#34495E"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/recipe_title_input"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="e.g., Spaghetti Carbonara"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:background="@drawable/edittext_white_rounded"
+            android:textSize="15sp"
+            android:layout_marginBottom="20dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Preparation Time *"
+            android:textColor="#34495E"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/recipe_time_input"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="e.g., 30 mins"
+            android:inputType="text"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:background="@drawable/edittext_white_rounded"
+            android:drawableStart="@drawable/ic_time"
+            android:layout_marginBottom="25dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Ingredients *"
+            android:textColor="#34495E"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/ingredients_input"
+            android:layout_width="match_parent"
+            android:layout_height="120dp"
+            android:hint="Enter each ingredient on a new line:
+- 2 eggs
+- 200g pasta
+- 100g bacon"
+            android:inputType="textMultiLine"
+            android:gravity="top"
+            android:padding="20dp"
+            android:background="@drawable/edittext_white_rounded"
+            android:layout_marginBottom="25dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Cooking Steps *"
+            android:textColor="#34495E"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <EditText
+            android:id="@+id/steps_input"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:hint="Enter step-by-step instructions:
+1. Boil water for pasta
+2. Cook bacon until crispy
+3. Mix eggs and cheese..."
+            android:inputType="textMultiLine"
+            android:gravity="top"
+            android:padding="20dp"
+            android:background="@drawable/edittext_white_rounded"
+            android:layout_marginBottom="30dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginBottom="20dp">
+
+            <Button
+                android:id="@+id/cancel_button"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:text="Cancel"
+                android:textColor="#7F8C8D"
+                android:textSize="15sp"
+                android:background="@drawable/button_outline_gray"
+                android:layout_marginEnd="10dp" />
+
+            <Button
+                android:id="@+id/save_button"
+                android:layout_width="0dp"
+                android:layout_height="55dp"
+                android:layout_weight="1"
+                android:text="Save Recipe"
+                android:textColor="#FFFFFF"
+                android:textSize="15sp"
+                android:textStyle="bold"
+                android:background="@drawable/button_gradient_green"
+                android:layout_marginStart="10dp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="By Hadiqa Sattar"
+            android:textColor="#95A5A6"
+            android:textSize="11sp"
+            android:layout_gravity="center_horizontal"
+            android:alpha="0.7" />
+
+    </LinearLayout>
+
+</ScrollView>

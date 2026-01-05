@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">CookBook+</string>
+    <string name="welcome">Welcome to CookBook+</string>
+    <string name="login">Login</string>
+    <string name="signup">Sign Up</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="first_name">First Name</string>
+    <string name="last_name">Last Name</string>
+    <string name="add_recipe">Add Recipe</string>
+    <string name="recipe_title">Recipe Title</string>
+    <string name="ingredients">Ingredients</string>
+    <string name="steps">Steps</string>
+    <string name="time">Time</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="share">Share</string>
+    <string name="trending">Trending Recipes</string>
+    <string name="my_recipes">My Recipes</string>
+    <string name="favorites">Favorites</string>
+    <string name="profile">Profile</string>
+    <string name="logout">Log Out</string>
+    <string name="no_recipes">No recipes yet. Add your first recipe!</string>
+    <string name="error_required">This field is required</string>
+    <string name="error_email">Enter a valid email</string>
+    <string name="error_password">Password must be 6+ characters</string>
+    <string name="error_password_match">Passwords don\'t match</string>
+    <string name="success_saved">Recipe saved successfully!</string>
+    <string name="success_updated">Recipe updated successfully!</string>
+    <string name="success_deleted">Recipe deleted successfully!</string>
+    <string name="by_inshrah">By Inshrah Sajal</string>
+</resources>
